@@ -322,6 +322,32 @@
       color: var(--text-muted);
     }
 
+    .footer-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      margin-bottom: 10px;
+    }
+
+    .footer-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--text-primary);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-sep {
+      color: var(--border-hover);
+      user-select: none;
+    }
+
     /* Responsywność – telefony */
     @media (max-width: 640px) {
       .container {
@@ -384,7 +410,7 @@
     <!-- Dokumenty i kalendarze -->
     <div class="section-label">Dokumenty i organizacja</div>
     <section class="links-grid">
-      <a class="link-card" href="https://docs.google.com/document/d/1SFzS9TKViHg7sDt20hmiVnC2yUi5Jl_tpxzk80X_7pc" target="_blank" rel="noopener noreferrer">
+      <a class="link-card" href="https://docs.google.com/document/d/1SFzS9TKViHg7sDt20hmiVnC2yUi5Jl_tpxzk80X_7pc/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
         <div class="card-left">
           <div class="icon-box">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
@@ -397,7 +423,7 @@
         <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
       </a>
 
-      <a class="link-card" href="https://docs.google.com/spreadsheets/d/1PuK9rxz5Y_aMn6bdMIBy8WI4sf9AiCgZU3z7Kb-NkXs" target="_blank" rel="noopener noreferrer">
+      <a class="link-card" href="https://docs.google.com/spreadsheets/d/1e5-TGXnzixqJOcH6xO2maon2we-204D-S_-aIFuhe5U/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
         <div class="card-left">
           <div class="icon-box">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
@@ -410,7 +436,7 @@
         <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
       </a>
 
-      <a class="link-card" href="https://docs.google.com/spreadsheets/d/1aip8cZZLoWQxrpJp3sTu0o40Evizqa7E9HORoPHRIC0" target="_blank" rel="noopener noreferrer">
+      <a class="link-card" href="https://docs.google.com/spreadsheets/d/1aip8cZZLoWQxrpJp3sTu0o40Evizqa7E9HORoPHRIC0/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
         <div class="card-left">
           <div class="icon-box">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
@@ -423,7 +449,7 @@
         <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
       </a>
 
-      <a class="link-card" href="https://docs.google.com/document/d/1UOPWh-6JdS7d64Qu7hqFiWCVnyH9JeW7nw7Le26Jk8A" target="_blank" rel="noopener noreferrer">
+      <a class="link-card" href="https://docs.google.com/document/d/1a-qg9C7eedgTujYm_YOF5dVgd8K6gTghrFLVCB_LMYc/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
         <div class="card-left">
           <div class="icon-box">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
@@ -461,19 +487,63 @@
         </div>
         <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
       </a>
+
+      <a class="link-card" href="https://drive.google.com/file/d/0B3Qalm1efnvodUJCbl9IY0R5Zm8/view?usp=sharing&resourcekey=0-XZ334pfyLOB9GERP-2bf7w" target="_blank" rel="noopener noreferrer">
+        <div class="card-left">
+          <div class="icon-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="card-text">
+            <div class="card-title">Vademecum</div>
+            <div class="card-sub">Wygląd sceniczny</div>
+          </div>
+        </div>
+        <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      </a>
+
+      <a class="link-card" href="https://docs.google.com/spreadsheets/d/1UDbCRFezNT7YC5HJdOV3oRAbnviZd1hBc9T2ZCaPOrQ/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+        <div class="card-left">
+          <div class="icon-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="card-text">
+            <div class="card-title">Tańczymy labada</div>
+            <div class="card-sub">Nagrania koncertów</div>
+          </div>
+        </div>
+        <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      </a>
+
+      <a class="link-card" href="https://docs.google.com/spreadsheets/d/10DFBZlZFu0eFLIpCFhaxXJC6g8qi0IVF_ZuO1QtGtHc/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+        <div class="card-left">
+          <div class="icon-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="card-text">
+            <div class="card-title">Stroje</div>
+            <div class="card-sub">Numery strojów</div>
+          </div>
+        </div>
+        <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      </a>
+      
+      <a class="link-card" href="https://docs.google.com/spreadsheets/d/10DFBZlZFu0eFLIpCFhaxXJC6g8qi0IVF_ZuO1QtGtHc/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+        <div class="card-left">
+          <div class="icon-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="card-text">
+            <div class="card-title">Śpiewnik</div>
+            <div class="card-sub">Teksty i akordy</div>
+          </div>
+        </div>
+        <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      </a>         
     </section>
 
     <!-- Kontakt -->
     <div class="section-label">Kontakt</div>
     <section class="contact-card">
-      <div class="contact-row">
-        <div class="contact-info">
-          <span class="contact-role">Forum Zespołowe</span>
-          <a class="contact-email" href="mailto:zpit-forum@zpit.pw.edu.pl">zpit-forum@zpit.pw.edu.pl</a>
-        </div>
-        <button class="copy-btn" type="button" data-copy="zpit-forum@zpit.pw.edu.pl">Kopiuj</button>
-      </div>
-
       <div class="contact-row">
         <div class="contact-info">
           <span class="contact-role">Sekretariat</span>
@@ -484,11 +554,61 @@
 
       <div class="contact-row">
         <div class="contact-info">
+          <span class="contact-role">Kadra</span>
+          <a class="contact-email" href="mailto:kadra@zpit.pw.edu.pl">kadra@zpit.pw.edu.pl</a>
+        </div>
+        <button class="copy-btn" type="button" data-copy="kadra@zpit.pw.edu.pl">Kopiuj</button>
+      </div>
+
+      <div class="contact-row">
+        <div class="contact-info">
           <span class="contact-role">Rada ZPiT PW</span>
           <a class="contact-email" href="mailto:rada@zpit.pw.edu.pl">rada@zpit.pw.edu.pl</a>
         </div>
         <button class="copy-btn" type="button" data-copy="rada@zpit.pw.edu.pl">Kopiuj</button>
       </div>
+      
+      <div class="contact-row">
+        <div class="contact-info">
+          <span class="contact-role">Taneczna</span>
+          <a class="contact-email" href="mailto:taneczna@zpit.pw.edu.pl">taneczna@zpit.pw.edu.pl</a>
+        </div>
+        <button class="copy-btn" type="button" data-copy="taneczna@zpit.pw.edu.pl">Kopiuj</button>
+      </div>
+      
+      <div class="contact-row">
+        <div class="contact-info">
+          <span class="contact-role">Wokalna</span>
+          <a class="contact-email" href="mailto:wokalna@zpit.pw.edu.pl">wokalna@zpit.pw.edu.pl</a>
+        </div>
+        <button class="copy-btn" type="button" data-copy="wokalna@zpit.pw.edu.pl">Kopiuj</button>
+      </div>
+      
+      <div class="contact-row">
+        <div class="contact-info">
+          <span class="contact-role">Kapela</span>
+          <a class="contact-email" href="mailto:kapela@zpit.pw.edu.pl">kapela@zpit.pw.edu.pl</a>
+        </div>
+        <button class="copy-btn" type="button" data-copy="kapela@zpit.pw.edu.pl">Kopiuj</button>
+      </div>            
+
+      <div class="contact-row">
+        <div class="contact-info">
+          <span class="contact-role">Aktywni członkowie</span>
+          <a class="contact-email" href="mailto:zpit-forum@zpit.pw.edu.pl">zpit-forum@zpit.pw.edu.pl</a>
+        </div>
+        <button class="copy-btn" type="button" data-copy="zpit-forum@zpit.pw.edu.pl">Kopiuj</button>
+      </div>      
+
+      <div class="contact-row">
+        <div class="contact-info">
+          <span class="contact-role">Forum Zespołowe</span>
+          <a class="contact-email" href="mailto:zpit-forum@zpit.pw.edu.pl">zpit-forum@zpit.pw.edu.pl</a>
+        </div>
+        <button class="copy-btn" type="button" data-copy="zpit-forum@zpit.pw.edu.pl">Kopiuj</button>
+      </div>
+
+
     </section>
 
     <!-- Social Media -->
@@ -505,7 +625,12 @@
     </nav>
 
     <footer class="footer">
-      Zespół Pieśni i Tańca Politechnika Warszawska
+      <div class="footer-links">
+        <a href="https://drive.google.com/file/d/1Cvp_d5-DzTB87IsTfGepNzkvCTXdt-SF/view?usp=sharing" target="_blank" rel="noopener noreferrer">Regulamin Zespołu</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://drive.google.com/file/d/1YgEAQFqHSIcG9uFE1cmdapv_EGt6gorC/view?usp=sharing" target="_blank" rel="noopener noreferrer">Regulamin Garderoby</a>
+      </div>
+      <div>Zespół Pieśni i Tańca Politechnika Warszawska</div>
     </footer>
   </main>
 
